@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home – Drinks Store</title>
+<style>
+  :root { --bg:#fff; --line:#222; --soft:#bbb; --text:#222; --muted:#777; --fill:#f3f3f3; --accent:#6a2fc0; --accent2:#e8631a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1a1a1a; --line:#ddd; --soft:#555; --text:#eee; --muted:#999; --fill:#262626; --accent:#a98bff; --accent2:#ff8a4d; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  a { color:inherit; text-decoration:none; }
+
+  header { border-bottom:1px solid var(--line); }
+  .top { display:flex; align-items:center; justify-content:space-between; padding:16px 0; }
+  .logo { border:1px dashed var(--line); padding:8px 20px; font-weight:bold; }
+  nav { display:flex; gap:10px; flex-wrap:wrap; }
+  .pill { display:inline-block; border:1px solid var(--line); background:transparent; color:var(--text); border-radius:20px; padding:8px 18px; font-size:13px; cursor:pointer; }
+  .pill:hover { background:var(--fill); }
+  .pill.solid { background:var(--line); color:var(--bg); }
+  .pill.solid:hover { opacity:.85; }
+  .pill.big { padding:14px 34px; font-size:15px; }
+
+  section { padding:50px 0; border-bottom:1px solid var(--soft); }
+  h1 { font-size:36px; margin-bottom:12px; }
+  h2 { font-size:24px; color:var(--accent2); margin-bottom:22px; }
+  h3 { font-size:18px; margin-bottom:8px; }
+  p { color:var(--muted); font-size:15px; }
+
+  .img { border:1px solid var(--line); background:var(--fill); position:relative; overflow:hidden;
+    background-image:linear-gradient(to top right,transparent calc(50% - .5px),var(--line),transparent calc(50% + .5px)),linear-gradient(to top left,transparent calc(50% - .5px),var(--line),transparent calc(50% + .5px)); }
+  .img img { width:100%; height:100%; object-fit:cover; position:absolute; inset:0; }
+
+  /* Hero */
+  .hero { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+  .hero .img { height:300px; }
+  .hero p { margin-bottom:24px; font-size:16px; }
+
+  /* About */
+  .about { display:grid; grid-template-columns:1fr 1.2fr; gap:40px; align-items:center; }
+  .about .img { height:240px; }
+
+  /* Cards */
+  .two, .three { display:grid; gap:24px; }
+  .two { grid-template-columns:1fr 1fr; }
+  .three { grid-template-columns:repeat(3,1fr); }
+  .card { border:1px solid var(--line); border-radius:10px; padding:22px; }
+  .card .icon { width:44px; height:44px; border:1px solid var(--line); border-radius:50%; background:var(--fill); margin-bottom:12px; }
+  .card.news .img { height:130px; margin-bottom:12px; }
+  .date { font-size:12px; color:var(--accent); font-weight:bold; margin-bottom:4px; }
+
+  /* CTA band */
+  .cta { text-align:center; border:1px solid var(--line); border-radius:12px; padding:50px 20px; background:var(--fill); }
+  .cta p { margin-bottom:22px; }
+  .cta h2 { color:var(--text); }
+
+  footer { padding:24px 0; text-align:center; font-size:12px; color:var(--muted); }
+
+  @media (max-width:760px) {
+    .hero,.about,.two,.three { grid-template-columns:1fr; }
+    h1 { font-size:28px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <div class="logo">LOGO</div>
+    <nav>
+      <a class="pill" href="#about">About</a>
+      <a class="pill" href="#mission">Mission &amp; Vision</a>
+      <a class="pill" href="#news">News</a>
+      <a class="pill" href="#contact">Contact</a>
+      <!-- Button to the shop page -->
+      <a class="pill solid" href="drinks-store-3-products.html">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>Mohito Bar8</h1>
+      <p>One or two lines that explain who you are and what you offer. Replace with your own text.</p>
+      <a class="pill solid big" href="drinks-store-3-products.html">Shop our drinks →</a>
+    </div>
+    <div class="img"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="img"></div>
+    <div>
+      <h2>About us</h2>
+      <p>Tell your story here: how the business started, who is behind it, and what makes your drinks special. A short paragraph is enough.</p>
+    </div>
+  </section>
+
+  <!-- MISSION & VISION -->
+  <section id="mission">
+    <h2>Mission &amp; Vision</h2>
+    <div class="two">
+      <div class="card"><div class="icon"></div><h3>Our mission</h3><p>Write what you do every day and who you do it for.</p></div>
+      <div class="card"><div class="icon"></div><h3>Our vision</h3><p>Write where you want the business to be in the future.</p></div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section id="values">
+    <h2>Our values</h2>
+    <div class="three">
+      <div class="card"><div class="icon"></div><h3>Value one</h3><p>Short description.</p></div>
+      <div class="card"><div class="icon"></div><h3>Value two</h3><p>Short description.</p></div>
+      <div class="card"><div class="icon"></div><h3>Value three</h3><p>Short description.</p></div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <h2>Latest news</h2>
+    <div class="three">
+      <div class="card news"><div class="img"></div><div class="date">DD / MM / YYYY</div><h3>News title</h3><p>Short summary of the news item.</p></div>
+      <div class="card news"><div class="img"></div><div class="date">DD / MM / YYYY</div><h3>News title</h3><p>Short summary of the news item.</p></div>
+      <div class="card news"><div class="img"></div><div class="date">DD / MM / YYYY</div><h3>News title</h3><p>Short summary of the news item.</p></div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION: leads to the shop -->
+  <section style="border-bottom:0">
+    <div class="cta">
+      <h2>Ready to try our drinks?</h2>
+      <p>See our products and prices, and order in a few clicks.</p>
+      <a class="pill solid big" href="drinks-store-3-products.html">View products &amp; buy</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="border-bottom:0; padding-top:10px">
+    <h2>Contact</h2>
+    <div class="three">
+      <div class="card"><h3>Address</h3><p>Street, City, Country</p></div>
+      <div class="card"><h3>Phone</h3><p>+000 000 000 000</p></div>
+      <div class="card"><h3>Email</h3><p>hello@yourstore.com</p></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 Store name · Instagram · Facebook</footer>
+
+</body>
+</html>
