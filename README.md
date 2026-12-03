@@ -1,5 +1,5 @@
 # MohitoBar
-Mohito Bar page (made by AI)
+Mohito Bar page (made with AI)
 
 
 ANASHE
